@@ -1,0 +1,34 @@
+# >>> proofs >>>
+# Managed by proofs init: re-running it replaces everything between these
+# markers, so put your own rules outside them.
+#
+# Source material is each machine's own: background the agents may read,
+# never cited, never committed (the axioms, axioms.toml, are committed);
+# and so is the library index proofs library update builds from it.
+conjectures/*/references/
+conjectures/*/library/
+# Each user's private notes for the planner: never committed or shared,
+# so every user keeps their own (README, "Comments").
+conjectures/*/comments.md
+# Each run's checkpoint and lock (core/checkpoint.py): local to the machine.
+conjectures/*/checkpoints/
+# The temp files a crashed rewrite can leave behind: proofs prune rewrites
+# a stream as <file>.<pid>.tmp beside it, then os.replace; a refutation is
+# written as .<name>...tmp and linked into place.
+conjectures/*/dags/*/*/*.tmp
+conjectures/*/certificates/*/*/*.tmp
+conjectures/*/computations/*/*/*.tmp
+conjectures/*/refutations/.*.tmp
+conjectures/*/axioms.lock.*.tmp
+# Code tools (codetools.py, execution.py): every execution's script and
+# log, and the per-machine limits and settings — the machine's, never the
+# conjecture's. .proofs-local.json, unanchored, covers the workspace's and
+# every conjecture's.
+conjectures/*/scratch/
+conjectures/*/limits.json
+.proofs-local.json
+conjectures/*/code/*/*/*.tmp
+# Never commit API keys (README "Backend": --api-key).
+.env
+.env.*
+# <<< proofs <<<
