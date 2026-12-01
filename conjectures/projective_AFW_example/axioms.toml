@@ -1,0 +1,11 @@
+# The axioms of this conjecture: results its proofs may cite without proving.
+# One table per axiom, keyed by its id. statement is required; slogan and
+# source are optional. Write LaTeX in a literal string ('''...''') to avoid
+# escaping backslashes. After editing, run `proofs axioms lock` (new axioms)
+# or `proofs axioms update` (edited or removed ones), and commit both files.
+#
+# [example_id]
+# slogan = "One sentence naming the result"
+# statement = '''
+# The full, self-contained statement, with its hypotheses.'''
+# source = "Where it comes from"
