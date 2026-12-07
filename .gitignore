@@ -26,6 +26,7 @@ conjectures/*/axioms.lock.*.tmp
 # every conjecture's.
 conjectures/*/scratch/
 conjectures/*/limits.json
+conjectures/*/run_settings.json
 .proofs-local.json
 conjectures/*/code/*/*/*.tmp
 # Never commit API keys (README "Backend": --api-key).
