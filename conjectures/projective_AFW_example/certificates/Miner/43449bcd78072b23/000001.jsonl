@@ -1,0 +1,9 @@
+{"type": "header", "user.id": "Miner", "user.name": "", "user.email": "", "run_id": "43449bcd78072b23"}
+{"type": "certificate", "lemma_id": "Miner/5000ad2072c87193/e1955a", "hash": "380a51bd102dadad7c7ce1703d06573cd316c438c288d13a614d4ff28972546b", "verifier": "Miner", "model": "qwen4-35b-a3b", "date": "2026-12-11T23:33:44Z"}
+{"type": "certificate", "lemma_id": "Spark/26531ebe32c1f846/ab07ed", "hash": "3e5e51b98a906045dd5fc78d1cc4599b7d484888cf4432a0085dcaac309dabd4", "verifier": "Miner", "model": "qwen4-35b-a3b", "date": "2026-12-11T23:51:53Z"}
+{"type": "certificate", "lemma_id": "Miner/46695ec2bbeb2c05/908fc7", "hash": "63d4bda40c99df4ea4a4fbeb1bccf462963e7d7909e3982923297982f0747b07", "verifier": "Miner", "model": "qwen4-35b-a3b", "date": "2026-12-11T23:59:38Z"}
+{"type": "certificate", "lemma_id": "Miner/46695ec2bbeb2c05/a03aba", "hash": "515e649456efc82cde42dc16355ed976f80f9f96986670ce5a95629f7b157379", "verifier": "Miner", "model": "qwen4-35b-a3b", "date": "2026-12-12T00:18:42Z"}
+{"type": "certificate", "lemma_id": "eoinm/0acc25de29c2f3de/7038ee", "hash": "3448235a8807407d2ec3c84c1d04b8b4acac33a92c7c6316cf43821663887070", "verifier": "Miner", "model": "qwen4-35b-a3b", "date": "2026-12-12T00:21:19Z"}
+{"type": "certificate", "lemma_id": "Miner/5000ad2072c87193/b1488f", "hash": "64df2331550722742c02986785fdbfdb4ab6daa08a0df96b6732bbdbfa102e5e", "verifier": "Miner", "model": "qwen4-35b-a3b", "date": "2026-12-12T00:25:08Z"}
+{"type": "certificate", "lemma_id": "eoinm/0acc25de29c2f3de/1dd1d6", "hash": "c3aa117d269ca814488605a1ce0d876c4ef5d2eb32eaeeb13a17222a83b2f964", "verifier": "Miner", "model": "qwen4-35b-a3b", "date": "2026-12-12T00:47:35Z"}
+{"type": "certificate", "lemma_id": "eoinm/0acc25de29c2f3de/b7d8d2", "hash": "15157825d452b31b1ddbcc04f2948e7a2856db29c3b21ca357812aa5f46b9d5b", "verifier": "Miner", "model": "qwen4-35b-a3b", "date": "2026-12-12T00:51:46Z"}

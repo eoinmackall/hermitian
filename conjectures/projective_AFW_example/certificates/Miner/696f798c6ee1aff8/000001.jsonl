@@ -1,0 +1,2 @@
+{"type": "header", "user.id": "Miner", "user.name": "", "user.email": "", "run_id": "696f798c6ee1aff8"}
+{"type": "certificate", "lemma_id": "Miner/5000ad2072c87193/02fe42", "hash": "349c480e5e9dcf6acaa1f86b4345ad731b468f78e3b88cb5620a41168ce4dd3d", "verifier": "Miner", "model": "qwen4-35b-a3b", "date": "2026-12-11T22:44:14Z"}

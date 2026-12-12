@@ -25,3 +25,6 @@
 {"type": "certificate", "lemma_id": "Miner/8b60b67f4ec6d066/ab4aa9", "hash": "7498e255871148331a3b86b68c3b4c480b4872d4bb36838d1df49bc3ff74dae0", "verifier": "Miner", "model": "qwen4-35b-a3b", "date": "2026-12-11T15:12:19Z"}
 {"type": "certificate", "lemma_id": "Miner/8b60b67f4ec6d066/197bb7", "hash": "e82856ae0fdc3a0b332dc374cee3602b95268de950fa784261f8eeebf22a6d6a", "verifier": "Miner", "model": "qwen4-35b-a3b", "date": "2026-12-11T15:16:26Z"}
 {"type": "certificate", "lemma_id": "Miner/8b60b67f4ec6d066/6aeff1", "hash": "c167f65992b53054dd31b52d154c1003f6fb0682fdf8a75e198dfe78e31a6d7b", "verifier": "Miner", "model": "qwen4-35b-a3b", "date": "2026-12-11T16:01:32Z"}
+{"type": "certificate", "lemma_id": "Miner/8b60b67f4ec6d066/daa0c8", "hash": "7b7696fce427883a73a0d2b9f96b7b754bea25af71e1ae6dc0fc8cef6b5c085c", "verifier": "Miner", "model": "qwen4-35b-a3b", "date": "2026-12-11T23:22:11Z"}
+{"type": "certificate", "lemma_id": "Miner/8b60b67f4ec6d066/f3b1d8", "hash": "2baaaf9f7e6b10b281d5e498cdb4b931a9e3dbdc4cb114abdf79e7f512013567", "verifier": "Miner", "model": "qwen4-35b-a3b", "date": "2026-12-12T00:45:35Z"}
+{"type": "certificate", "lemma_id": "Miner/8b60b67f4ec6d066/c72560", "hash": "63c295048654d704627df6ee6284cb59759378904a54ad18c628879b8504cf0d", "verifier": "Miner", "model": "qwen4-35b-a3b", "date": "2026-12-12T01:03:42Z"}
