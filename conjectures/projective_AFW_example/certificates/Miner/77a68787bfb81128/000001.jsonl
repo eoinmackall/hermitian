@@ -1,0 +1,3 @@
+{"type": "header", "user.id": "Miner", "user.name": "", "user.email": "", "run_id": "77a68787bfb81128"}
+{"type": "certificate", "lemma_id": "Miner/77a68787bfb81128/f544ff", "hash": "662e56184dc1d75fbf56a808a8f716f05436c769f2cf561901e8581e3f69f2d9", "verifier": "Miner", "model": "qwen4-35b-a3b", "date": "2026-12-18T20:42:35Z"}
+{"type": "certificate", "lemma_id": "Miner/77a68787bfb81128/4ee4ab", "hash": "c0511ce60ebd7b29d05111f1798e2eeb051d87ff66381fcf915ff0a65235533f", "verifier": "Miner", "model": "qwen4-35b-a3b", "date": "2026-12-18T21:27:25Z"}

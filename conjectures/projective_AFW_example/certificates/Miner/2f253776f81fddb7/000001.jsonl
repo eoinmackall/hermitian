@@ -1,0 +1,10 @@
+{"type": "header", "user.id": "Miner", "user.name": "", "user.email": "", "run_id": "2f253776f81fddb7"}
+{"type": "certificate", "lemma_id": "Miner/d90cf294436861a2/e8fad1", "hash": "62ba7fb46247951529a81e6bcb390022a7bf3329bb4e928193f8f09d6c398370", "verifier": "Miner", "model": "qwen4-35b-a3b", "date": "2026-12-17T22:51:14Z"}
+{"type": "certificate", "lemma_id": "Miner/09e0aa1895f1685c/1149a3", "hash": "50fd0c96056ec58b37410c240607ebb61e45c0cf1e8d2d6dad3c7a5aa6f13b4d", "verifier": "Miner", "model": "qwen4-35b-a3b", "date": "2026-12-17T23:11:05Z"}
+{"type": "certificate", "lemma_id": "eoinm/0acc25de29c2f3de/e80b4a", "hash": "46fcd2759fb095c68e406994c51d08083229ec55a1d62893c9cef3ab0911140c", "verifier": "Miner", "model": "qwen4-35b-a3b", "date": "2026-12-17T23:18:25Z"}
+{"type": "certificate", "lemma_id": "Miner/5000ad2072c87193/1ba54f", "hash": "d1e64f35cd8a557fccc10768747389f33a9d1eec5a73026138b97d6e88d54061", "verifier": "Miner", "model": "qwen4-35b-a3b", "date": "2026-12-17T23:54:21Z"}
+{"type": "certificate", "lemma_id": "Miner/09e0aa1895f1685c/eaa563", "hash": "9e78ba85107c110bd139368dc2c12ff93bf072c8ddfbd069740455ed732241e3", "verifier": "Miner", "model": "qwen4-35b-a3b", "date": "2026-12-18T00:25:32Z"}
+{"type": "certificate", "lemma_id": "Miner/5000ad2072c87193/511c7f", "hash": "7bb508ebb345dfbbcca94bc66f3412b4c00c7e3014a57cfc1701e13f979fb584", "verifier": "Miner", "model": "qwen4-35b-a3b", "date": "2026-12-18T00:35:13Z"}
+{"type": "certificate", "lemma_id": "Miner/2f253776f81fddb7/cf7f67", "hash": "b7514e588950e379d6984f56eb3d41445bc6651773075202b1e6e97fd4741864", "verifier": "Miner", "model": "qwen4-35b-a3b", "date": "2026-12-18T00:40:00Z"}
+{"type": "certificate", "lemma_id": "Miner/5000ad2072c87193/721fbd", "hash": "e0a49cd1990c971179d1fd710dff21f7d9679c1dfcf0759a7bb174a27c706d63", "verifier": "Miner", "model": "qwen4-35b-a3b", "date": "2026-12-18T01:03:37Z"}
+{"type": "certificate", "lemma_id": "Miner/5000ad2072c87193/cbb12f", "hash": "c0da4627face2b97bb3424f501ae9d337b6a43b0fb9f77c1a6702f1c1ac2f936", "verifier": "Miner", "model": "qwen4-35b-a3b", "date": "2026-12-18T01:17:44Z"}
