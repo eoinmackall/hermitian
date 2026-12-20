@@ -1,0 +1,2 @@
+{"type": "header", "user.id": "Miner", "user.name": "", "user.email": "", "run_id": "61c10c6bcf87c979"}
+{"type": "certificate", "lemma_id": "eoinm/b75c081a2cd8cdd2/93138a", "hash": "85a19a0089782e07ec1d1ac5d4d392654b8c0ee40bb405bdf0d43a33347ebb94", "verifier": "Miner", "model": "muse-glimmer-1.5-30b", "date": "2026-12-19T23:05:40Z"}
